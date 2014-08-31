@@ -1,5 +1,6 @@
 You must create `configure.php` file in the directory `includes/`.
 You must import the initial database tables to your database:
+
 https://gist.github.com/bob53181/381c5196aea0132263cf
 
 If you want to use table prefixes (for shared databases), you can manually edit the contents of the MySQL dump (using replace) or you can use the SQL Rename Table statement.
