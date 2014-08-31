@@ -9,4 +9,8 @@ This is a sample configuration:
 
 https://gist.github.com/bob53181/291fe7db503e12cf60cc
 
-After you configure sports cubed and check that the server has read permission for its files and execute permissions for the folders and read/write/execute permissions to DIR_WS_DATABASE, you should run `parser.php`. You can setup a cron/anacron job to execute the file periodically.
+After you configure sports cubed and check that the server has read permission for its files and execute permissions for the directories and read/write/execute permissions to DIR_WS_DATABASE, you should run `parser.php`. You can setup a cron/anacron job to execute the file periodically.
+
+For the front-end, you must download the binaries archive sports-cubed-binary-ext with images and external libraries - the files of the project that are not in the source control. Extract them in the same directory like the source files, for example, the root directory should contain includes, img and js directories:
+
+https://github.com/bob53181/sports-cubed/releases
